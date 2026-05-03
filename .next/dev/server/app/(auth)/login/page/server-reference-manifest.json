@@ -1,0 +1,41 @@
+{
+  "node": {
+    "400b8b2f7844efbbc3cea139bf81a48b50806392b9": {
+      "workers": {
+        "app/(auth)/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/components/auth/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "login",
+          "filename": "src/components/auth/actions.ts"
+        }
+      },
+      "exportedName": "login",
+      "filename": "src/components/auth/actions.ts"
+    },
+    "0022569ce9f702ab5065abf73640191436835ca061": {
+      "workers": {
+        "app/(auth)/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/components/auth/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "loginWithGitHub",
+          "filename": "src/components/auth/actions.ts"
+        }
+      },
+      "exportedName": "loginWithGitHub",
+      "filename": "src/components/auth/actions.ts"
+    },
+    "001f740cd76d9ebf4f9bd68c52ad056f09af570c9e": {
+      "workers": {
+        "app/(auth)/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/components/auth/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "loginWithGoogle",
+          "filename": "src/components/auth/actions.ts"
+        }
+      },
+      "exportedName": "loginWithGoogle",
+      "filename": "src/components/auth/actions.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/bilalzafar/Personal%20Projects/Prompt-Git/src/app/%28auth%29/layout.tsx"],"sourcesContent":["export default function AuthLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <div className=\"min-h-screen flex items-center justify-center bg-[var(--color-background)] relative overflow-hidden\">\n      {/* Background gradient orbs */}\n      <div className=\"absolute top-1/4 -left-32 w-96 h-96 bg-[var(--color-primary)]/10 rounded-full blur-3xl pointer-events-none\" />\n      <div className=\"absolute bottom-1/4 -right-32 w-96 h-96 bg-[var(--color-primary)]/5 rounded-full blur-3xl pointer-events-none\" />\n      <div className=\"relative z-10 w-full max-w-md px-4\">{children}</div>\n    </div>\n  );\n}\n"],"names":["AuthLayout","children","className"],"mappings":";;;;;;AAAe,SAASA,WAAW,EACjCC,QAAQ,EAGT;IACC,qBACE,8OAAC;QAAIC,WAAU;;0BAEb,8OAAC;gBAAIA,WAAU;;;;;;0BACf,8OAAC;gBAAIA,WAAU;;;;;;0BACf,8OAAC;gBAAIA,WAAU;0BAAsCD;;;;;;;;;;;;AAG3D"}}]
+}
